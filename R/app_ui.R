@@ -286,6 +286,7 @@ app_ui <- function() {
       "R packages.",
       htmltools::br(),
       htmltools::span(id = "version", version_text())
-    )
+    ),
+    acknowledgements()
   )
 }
