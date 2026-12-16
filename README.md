@@ -45,6 +45,29 @@ available, as in the `tests` workflow on every pull request.
   (`smoke-test.R`), run by `.github/workflows/shinylive.yml`. Pushes to
   `main` publish the build to GitHub Pages.
 
+## Authors and acknowledgements
+
+This app was co-developed by Xiaoran Lai, Zhulin Yin and Christina Yap. The
+current version was developed by Xiaoran Lai, building on an initial version
+developed by Zhulin Yin and Christina Yap with software development support
+from the Research Software Engineering (RSE) Group at The Institute of Cancer
+Research.
+
+We gratefully acknowledge the Research Software Engineering (RSE) Group at The
+Institute of Cancer Research (<https://doi.org/10.5281/zenodo.10638989>), in
+particular Yi Chen (a member of the team at the time), for their work on the
+prototype. We also thank Ken Cheung and Shing Lee (Department of Biostatistics,
+Columbia University Mailman School of Public Health, New York City, New York,
+USA) for their involvement in the inception of the app.
+
+Xiaoran Lai, NIHR Development and Skills Enhancement Award (NIHR500663), is
+funded by the National Institute for Health and Care Research (NIHR) for this
+research project. The views expressed are those of the author(s) and not
+necessarily those of the NIHR or the Department of Health and Social Care.
+
+The manuscript describing DTP-TITE has not yet been published. The citation
+will be added here when it is available.
+
 ## License
 
 GPL (>= 3), the same as `dtptite`. Copyright The Institute of Cancer

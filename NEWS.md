@@ -10,6 +10,8 @@
 * The app runs in the browser as a Shinylive build on GitHub Pages
   (<https://icr-epat.github.io/dtptite-shiny/>), so trial data stays on the
   user's computer.
+* Authors and acknowledgements are shown at the foot of the page and in the
+  README.
 * The recommended dose on each projected day is checked against the legacy
   engine (`dtpcrm::applied_titecrm()`, looped as the legacy app did) on the
   legacy test files and 100 random trials (`test-legacy-parity.R`). Without
